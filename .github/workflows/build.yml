@@ -12,7 +12,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-- name: Build with Buildozer (Docker)
+
+      - name: Build with Buildozer (Docker)
         uses: ArtemSBulgakov/buildozer-action@v1
         id: buildozer
         with:
